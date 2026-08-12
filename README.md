@@ -2,36 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Professor & Student Pages - README</title>
-    <style>
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            line-height: 1.6;
-            margin: 40px;
-            background-color: #f9f9f9;
-            color: #333;
-        }
-        h1, h2, h3 {
-            color: #2c3e50;
-        }
-        code, pre {
-            background: #eee;
-            padding: 10px;
-            display: block;
-            overflow-x: auto;
-            border-radius: 5px;
-        }
-        ul {
-            margin-left: 20px;
-        }
-        .section {
-            background: #ffffff;
-            padding: 20px;
-            margin-bottom: 20px;
-            border-radius: 8px;
-            box-shadow: 0 0 5px rgba(0,0,0,0.05);
-        }
-    </style>
+   
 </head>
 <body>
 
